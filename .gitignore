@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+# Editors
+.vscode/
+.idea/
+# OS
+.DS_Store
+Thumbs.db
+# Artifacts
+storage/indices/
+!storage/indices/.gitkeep
+logs/
+*.faiss
+*.pkl
+# Streamlit
+.streamlit/
+# PDFs/uploads
+uploads/
+
